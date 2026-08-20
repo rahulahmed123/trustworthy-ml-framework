@@ -1,0 +1,37 @@
+project:
+  random_state: 42
+  output_dir: reports
+  model_dir: models
+
+data:
+  url: https://archive.ics.uci.edu/ml/machine-learning-databases/adult/adult.data
+  local_path: data/adult.data
+  target: income
+  test_size: 0.2
+  validation_size: 0.15
+  sample_limit: null
+
+classical_ml:
+  models:
+    - logistic_regression
+    - random_forest
+    - gradient_boosting
+    - svm
+
+deep_learning:
+  enabled: true
+  epochs: 25
+  batch_size: 256
+  learning_rate: 0.001
+  hidden_layers: [128, 64]
+  dropout: 0.35
+  mc_samples: 30
+  patience: 5
+
+uncertainty:
+  confidence_thresholds: [0.5, 0.6, 0.7, 0.8, 0.9]
+
+xai:
+  enabled: true
+  max_explanation_samples: 300
+  shap_background_samples: 100

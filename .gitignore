@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Data/model/report artifacts
+data/*.data
+models/*.joblib
+reports/*.csv
+reports/*.json
+reports/*.png
+reports/*.txt
